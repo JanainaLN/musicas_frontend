@@ -1,10 +1,13 @@
 const urlBackend = "http://localhost:3000"
 
-const listaMusicas = document.getElementById("listaMusica")
+const listaMusicas = document.getElementById("listaMusicas")
 
 async function buscarMusicas(){
     const resposta = await fetch(urlBackend)
-    const musica = await resposta.json()
+    const musicas = await resposta.json() 
+    
+    listaMusicas.innerHTML = ""
+
     musicas.forEach((musica) => {
         listaMusicas.innerHTML += `
             <article class="musica">
