@@ -44,4 +44,4 @@ async function apagarMusica(id) {
     }
 }
 
-carregarMusicas();
+buscarMusicas()
