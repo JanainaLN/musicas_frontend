@@ -1,5 +1,4 @@
-const urlBackend = "https://musicasbackend-sljm6s1io-janaina-santos-projects.vercel.app";
-
+const urlBackend = "https://musicas-backend-zeta-coral.vercel.app";
 const parametros = new URLSearchParams(window.location.search);
 const id = parametros.get("id");
 

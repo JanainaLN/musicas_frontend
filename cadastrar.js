@@ -1,5 +1,4 @@
-const urlBackend = "https://musicasbackend-sljm6s1io-janaina-santos-projects.vercel.app";
-
+const urlBackend = "https://musicas-backend-zeta-coral.vercel.app";
 const inputTitulo = document.getElementById("titulo");
 const inputArtista = document.getElementById("artista");
 const inputGenero = document.getElementById("genero");
