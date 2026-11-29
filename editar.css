@@ -7,7 +7,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f3f8;
+    background-color: #dbdbdb;
     color: #333;
 }
 
@@ -24,7 +24,7 @@ main {
 /* Link voltar */
 .voltar {
     display: inline-block;
-    color: #6c4ab6;
+    color: #025686;
     text-decoration: none;
     margin-bottom: 25px;
 }
@@ -35,7 +35,7 @@ main {
 
 /* Título */
 h1 {
-    color: #6c4ab6;
+    color:#0a0330;
     margin-bottom: 25px;
 }
 
@@ -62,14 +62,14 @@ h1 {
 }
 
 .formulario input:focus {
-    border-color: #6c4ab6;
+    border-color: #060885;
 }
 
 /* Botão */
 #botaoSalvar {
     width: 100%;
     padding: 13px;
-    background-color: #6c4ab6;
+    background-color: #718dc9;
     color: white;
     border: none;
     border-radius: 5px;
@@ -80,5 +80,6 @@ h1 {
 }
 
 #botaoSalvar:hover {
-    background-color: #56369b;
+      background-color: #4d6780;
+
 }
