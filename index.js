@@ -1,12 +1,12 @@
-const urlBackend = "[https://musicasbackend-sljm6s1io-janaina-santos-projects.vercel.app](https://musicasbackend-sljm6s1io-janaina-santos-projects.vercel.app)"
+const urlBackend = "https://musicasbackend-sljm6s1io-janaina-santos-projects.vercel.app";
 
-const listaMusicas = document.getElementById("listaMusicas")
+const listaMusicas = document.getElementById("listaMusicas");
 
-async function buscarMusicas(){
-    const resposta = await fetch(urlBackend)
-    const musicas = await resposta.json() 
+async function buscarMusicas() {
+    const resposta = await fetch(urlBackend);
+    const musicas = await resposta.json(); 
     
-    listaMusicas.innerHTML = ""
+    listaMusicas.innerHTML = "";
 
     musicas.forEach((musica) => {
         listaMusicas.innerHTML += `
@@ -19,11 +19,11 @@ async function buscarMusicas(){
                     <button class="apagar" onclick="apagarMusica(${musica.id})">Apagar</button>
                 </div>
             </article>
-        `
-    })
+        `;
+    });
 }
 
-buscarMusicas()
+buscarMusicas();
 
 async function apagarMusica(id) {
     const confirmou = confirm("Tem certeza que quer apagar essa música?");
@@ -43,5 +43,3 @@ async function apagarMusica(id) {
         alert("Não foi possível conectar ao servidor para apagar a música.");
     }
 }
-
-buscarMusicas()
