@@ -43,3 +43,5 @@ async function apagarMusica(id) {
         alert("Não foi possível conectar ao servidor para apagar a música.");
     }
 }
+
+carregarMusicas();
